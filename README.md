@@ -26,7 +26,7 @@ Easily create, organize, and move tasks across columns like **To Do**, **In Prog
 
 ## 🚀 Live Demo
 
-Experience FlyTix in action:
+Experience kanbanBOARD in action:
 
 - 🌐 **Frontend App** → [kanbanBOARD](https://sami-kanbanboard.netlify.app/)
 
